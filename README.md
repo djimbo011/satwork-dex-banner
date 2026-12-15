@@ -10,7 +10,7 @@ Two banner variations for the SATWORK ($SAT) token page on DEX Screener, built f
 
 ![Variation B](png/satwork-banner-b-1500x500.png)
 
-How both read at the sizes DEX Screener actually shows them (600x200, and about 360x120 in the token info column):
+How both read at the size DEX Screener serves (600x200) and at 360x120, roughly the width a phone gives the header:
 
 ![Review sheet](preview/review-sheet.png)
 
